@@ -11,8 +11,7 @@
 
 ## 하이브리드 앱
 
-* 효율적인 광고 타겟팅을 위해서는 웹뷰내에 서드파티 쿠키를 사용가능하게끔 적용이 필요하다.
-* [하이브리드 앱]()
+* [하이브리드 앱](https://github.com/gomfactory/AdPie-Android-SDK/wiki/5.-%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C-%EC%95%B1)
 
 ## 공통
 
