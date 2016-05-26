@@ -15,5 +15,5 @@
 
 ## 공통
 
-* [오류코드](https://github.com/gomfactory/AdPie-Android-SDK/wiki/4.-%EC%97%90%EB%9F%AC%EC%BD%94%EB%93%9C)
+* [에러코드](https://github.com/gomfactory/AdPie-Android-SDK/wiki/4.-%EC%97%90%EB%9F%AC%EC%BD%94%EB%93%9C)
 * [디버깅](https://github.com/gomfactory/AdPie-Android-SDK/wiki/6.-%EB%94%94%EB%B2%84%EA%B9%85)
