@@ -1,4 +1,4 @@
-[Home](https://github.com/gomfactory/AdPie-Android-SDK/wiki)
+**[Home](https://github.com/gomfactory/AdPie-Android-SDK/wiki)**
 
 ### SDK 연동 준비
 
