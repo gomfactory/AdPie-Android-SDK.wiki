@@ -2,18 +2,18 @@
 
 ## SDK 연동 준비
 
-* [프로젝트 설정](https://github.com/gomfactory/AdPie-Android-SDK/wiki/1.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95)
+* [프로젝트 설정](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95)
 
 ## 광고 연동
 
-* [배너 광고 연동](https://github.com/gomfactory/AdPie-Android-SDK/wiki/2.-%EB%B0%B0%EB%84%88-%EA%B4%91%EA%B3%A0-%EC%97%B0%EB%8F%99)
-* [전면 광고 연동](https://github.com/gomfactory/AdPie-Android-SDK/wiki/3.-%EC%A0%84%EB%A9%B4-%EA%B4%91%EA%B3%A0-%EC%97%B0%EB%8F%99)
+* [배너 광고 연동](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EB%B0%B0%EB%84%88-%EA%B4%91%EA%B3%A0-%EC%97%B0%EB%8F%99)
+* [전면 광고 연동](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EC%A0%84%EB%A9%B4-%EA%B4%91%EA%B3%A0-%EC%97%B0%EB%8F%99)
 
 ## 하이브리드 앱
 
-* [하이브리드 앱](https://github.com/gomfactory/AdPie-Android-SDK/wiki/5.-%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C-%EC%95%B1)
+* [하이브리드 앱](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C-%EC%95%B1)
 
 ## 공통
 
-* [에러코드](https://github.com/gomfactory/AdPie-Android-SDK/wiki/4.-%EC%97%90%EB%9F%AC%EC%BD%94%EB%93%9C)
-* [디버깅](https://github.com/gomfactory/AdPie-Android-SDK/wiki/6.-%EB%94%94%EB%B2%84%EA%B9%85)
+* [에러코드](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EC%97%90%EB%9F%AC%EC%BD%94%EB%93%9C)
+* [디버깅](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EB%94%94%EB%B2%84%EA%B9%85)
