@@ -13,6 +13,10 @@
 
 * [하이브리드 앱](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C-%EC%95%B1)
 
+## 미디에이션(Mediation)
+
+* [구글 애드몹](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EA%B5%AC%EA%B8%80-%EC%95%A0%EB%93%9C%EB%AA%B9-%EB%AF%B8%EB%94%94%EC%97%90%EC%9D%B4%EC%85%98)
+
 ## 공통
 
 * [에러코드](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EC%97%90%EB%9F%AC%EC%BD%94%EB%93%9C)
