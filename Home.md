@@ -4,16 +4,16 @@
 
 * [프로젝트 설정](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95)
 
-## 광고 연동(Integration)
+## 광고 연동 (Integration)
 
 * [배너 광고 연동](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EB%B0%B0%EB%84%88-%EA%B4%91%EA%B3%A0-%EC%97%B0%EB%8F%99)
 * [전면 광고 연동](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EC%A0%84%EB%A9%B4-%EA%B4%91%EA%B3%A0-%EC%97%B0%EB%8F%99)
 
-## 하이브리드 앱(Hybrid App)
+## 하이브리드 앱 (Hybrid App)
 
 * [하이브리드 앱](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C-%EC%95%B1)
 
-## 미디에이션(Mediation)
+## 미디에이션 (Mediation)
 
 * [구글 애드몹](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EA%B5%AC%EA%B8%80-%EC%95%A0%EB%93%9C%EB%AA%B9-%EB%AF%B8%EB%94%94%EC%97%90%EC%9D%B4%EC%85%98)
 
