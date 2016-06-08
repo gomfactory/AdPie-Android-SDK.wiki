@@ -9,7 +9,7 @@
 * [배너 광고 연동](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EB%B0%B0%EB%84%88-%EA%B4%91%EA%B3%A0-%EC%97%B0%EB%8F%99)
 * [전면 광고 연동](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EC%A0%84%EB%A9%B4-%EA%B4%91%EA%B3%A0-%EC%97%B0%EB%8F%99)
 
-## 하이브리드 앱
+## 하이브리드 앱(Hybrid App)
 
 * [하이브리드 앱](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C-%EC%95%B1)
 
