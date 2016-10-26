@@ -22,3 +22,4 @@
 
 * [에러코드](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EC%97%90%EB%9F%AC%EC%BD%94%EB%93%9C)
 * [디버깅](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EB%94%94%EB%B2%84%EA%B9%85)
+* [타겟팅](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%ED%83%80%EA%B2%9F%ED%8C%85)
