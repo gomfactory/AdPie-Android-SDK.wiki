@@ -1,6 +1,6 @@
 ## Step 1 : 준비
 * [프로젝트 설정](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95)을 통해 광고 연동을 위한 준비를 한다.
-* [사이트](http://my.adpies.com) 에서 매체를 등록하여 Media ID 를 발급받고, 슬롯을 등록하면서 슬롯유형을 Pre-roll 을 선택하고 Slot ID 를 발급받는다.
+* [사이트](http://my.adpies.com) 에서 매체를 등록하여 Media ID 를 발급받고, 슬롯을 등록하면서 슬롯유형을 `Pre-roll` 로 선택하고 Slot ID 를 발급받는다.
 
 ## Step 2 : 레이아웃 XML에 슬롯 지정
 * 아래와 같이 레이아웃 XML 에 비디오 광고뷰 (`VideoAdView`)를 기존 컨텐츠의 비디오뷰 영역과 겹치도록 한다.
