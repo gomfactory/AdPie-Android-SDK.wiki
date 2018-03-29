@@ -72,20 +72,48 @@
         }
 
         @Override
-        public void onVideoAdStarted() {
-           // 비디오 광고 시작 이벤트 발생
-        }
-
-        @Override
-        public void onVideoAdClicked() {
+        public void onAdClicked() {
            // 광고 클릭 후 이벤트 발생
         }
+    });
+```
+
+## 광고 리스너 사용 (비디오)
+* 비디오 광고의 경우 비디오 플레이에 대한 이벤트를 받을 수 있다.
+```java
+    interstitialAd.setVideoAdPlaybackListener(new VideoAdPlaybackListener() {
+        @Override
+        public void onVideoAdStarted() {
+            // 비디오 광고 시작 이벤트 알림
+        }
 
         @Override
-        public void onVideoAdCompleted(Constants.VideoCompletionState videoCompletionState) {
-           // 비디오 광고 끝 이벤트 발생
-           // videoCompletionState 을 통해 처리 상태 확인(COMPLETED, SKIPPED, STOPPED, ERROR)
-           playCustomVideo();
+        public void onVideoAdPaused() {
+            // 비디오 광고 일시중지 이벤트 알림
+        }
+
+        @Override
+        public void onVideoAdStopped() {
+            // 비디오 광고 중지 이벤트 알림
+            playCustomVideo();
+        }
+
+        @Override
+        public void onVideoAdSkipped() {
+            // 비디오 광고 건너뜀 이벤트 알림
+            playCustomVideo();
+        }
+
+        @Override
+        public void onVideoAdError() {
+            // 비디오 광고 오류 이벤트 알림
+            playCustomVideo();
+        }
+
+        @Override
+        public void onVideoAdCompleted() {
+            // 비디오 광고 완료 이벤트 알림
+            playCustomVideo();
         }
     });
 ```
