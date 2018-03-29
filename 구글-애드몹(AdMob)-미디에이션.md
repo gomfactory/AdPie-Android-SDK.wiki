@@ -1,5 +1,5 @@
 ## Google Admob Mediation
-* 구글 애드몹의 미디에이션 중 하나의 애드 네트워크로 구성할 수 있다.
+* 구글 애드몹의 미디에이션 중 하나의 애드 네트워크(Ad Network)로 구성할 수 있다.
 
 ## Step 1 : 준비
 * [프로젝트 설정](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95)을 통해 광고 연동을 위한 준비를 한다.
