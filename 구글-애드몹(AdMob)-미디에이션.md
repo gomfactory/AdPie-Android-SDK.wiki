@@ -39,7 +39,7 @@
 
 > Parameter 정보에는 AdPie에서 발급받은 **Slot ID**를 입력한다. 
 
-![Custom Event](https://github.com/gomfactory/AdPie-Android-SDK/wiki/image/android_sdk_mopub_customevent.png)
+![Custom Event](https://github.com/gomfactory/AdPie-Android-SDK/wiki/image/android_sdk_admob_customevent.png)
 
 * 8) **계속(Continue)** 버튼을 클릭한다.
 * 9) eCPM 및 국가별 설정을 한다.
