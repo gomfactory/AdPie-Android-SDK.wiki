@@ -21,6 +21,7 @@
 
 * [구글 애드몹(Google AdMob)](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EA%B5%AC%EA%B8%80-%EC%95%A0%EB%93%9C%EB%AA%B9(AdMob)-%EB%AF%B8%EB%94%94%EC%97%90%EC%9D%B4%EC%85%98)
 * [모펍(MoPub)](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EB%AA%A8%ED%8E%8D(MoPub)-%EB%AF%B8%EB%94%94%EC%97%90%EC%9D%B4%EC%85%98)
+* [모펍(MoPub) - JavaScript](https://github.com/gomfactory/AdPie-Web-SDK/wiki/%EB%AA%A8%ED%8E%8D(MoPub)-%EB%AF%B8%EB%94%94%EC%97%90%EC%9D%B4%EC%85%98-(JavaScript-Tag))
 
 ## 공통
 
