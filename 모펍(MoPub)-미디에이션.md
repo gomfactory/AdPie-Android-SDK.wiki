@@ -19,7 +19,7 @@
 ## Step 3 : Custom Event 클래스 추가
 * [AdPieBanner.java](https://github.com/gomfactory/AdPie-Android-SDK/blob/master/AdPieSample/app/src/main/java/com/gomfactory/adpie/mediation/mopub/AdPieBanner.java) : 모펍 미디에이션을 위한 띠배너용 CustomEvent 클래스
 * [AdPieInterstitial.java](https://github.com/gomfactory/AdPie-Android-SDK/blob/master/AdPieSample/app/src/main/java/com/gomfactory/adpie/mediation/mopub/AdPieInterstitial.java) : 모펍 미디에이션을 위한 전면배너용 CustomEvent 클래스
-* [AdPieNative.java](https://github.com/gomfactory/AdPie-Android-SDK/blob/master/AdPieSample/app/src/main/java/com/gomfactory/adpie/mediation/mopub/AdPieNative.java) : 모펍 미디에이션을 위한 전면배너용 CustomEvent 클래스
+* [AdPieNative.java](https://github.com/gomfactory/AdPie-Android-SDK/blob/master/AdPieSample/app/src/main/java/com/gomfactory/adpie/mediation/mopub/AdPieNative.java) : 모펍 미디에이션을 위한 네이티브용 CustomEvent 클래스
 * 위의 3개의 클래스는 `com.gomfactory.adpie.mediation.mopub` 패키지에 위치하고 있으며, 개발중인 앱 프로젝트에 복사를 진행한다.
 
 ## Step 4 : 미디에이션 등록(Custom Event)
