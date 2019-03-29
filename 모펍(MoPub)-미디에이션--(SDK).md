@@ -25,7 +25,7 @@
 * 위의 3개의 클래스는 `com.gomfactory.adpie.mediation.mopub` 패키지에 위치하고 있으며, 개발중인 앱 프로젝트에 복사를 진행한다.
 
 ## Step 4 : 미디에이션 등록(Custom Event)
-* 아래의 절차대로 진행을 해야 하며, 자세한 사항은 [Custom Event](https://developers.mopub.com/docs/android/custom-events) 를 확인한다.
+* 아래의 절차대로 진행을 해야 하며, 자세한 사항은 [Networks (Custom SDK Network)](https://developers.mopub.com/publishers/ui/networks/) 를 확인한다.
 * 1) [모펍](https://app.mopub.com) 사이트 통해 로그인을 한다.
 * 2) **Networks** 탭을 클릭한다.
 * 3) **New Network** 버튼을 클릭하여 팝업창을 띄운다.
