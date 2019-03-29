@@ -1,8 +1,10 @@
 ## MoPub Mediation
-* 모펍(Mopub)의 미디에이션 중 하나의 애드 네트워크(Ad Network)로 구성할 수 있다.
+* 모펍(MoPub)의 미디에이션 중 하나의 애드 네트워크(Ad Network)로 구성할 수 있다.
+* 지원하는 광고 포맷으로는 배너, 전면배너, 네이티브(이미지)가 있다.
 
 ## Step 1 : 준비
-* [프로젝트 설정](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95)을 통해 광고 연동을 위한 준비를 한다.
+* 연동하려는 앱이 MoPub 계정에 등록되어 있으며, MoPub SDK와 연동되어 있어야 한다.
+* 연동하려는 앱이 AdPie 계정에 등록되어 있어야 하며, [프로젝트 설정](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95)을 통해 AdPie 광고 연동을 위한 준비를 한다.
 
 ## Step 2 : SDK 초기화
 * AdPie 광고를 사용하기 위해서는 메인 액티비티에서 SDK 초기화를 꼭 해주어야 한다.
