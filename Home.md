@@ -27,3 +27,4 @@
 
 * [에러코드](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EC%97%90%EB%9F%AC%EC%BD%94%EB%93%9C)
 * [디버깅](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EB%94%94%EB%B2%84%EA%B9%85)
+* [광고 클릭 (브라우저 우선순위)](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EA%B4%91%EA%B3%A0-%ED%81%B4%EB%A6%AD-(%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84))
