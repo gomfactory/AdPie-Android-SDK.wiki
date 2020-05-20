@@ -7,7 +7,7 @@
 ## 광고 연동 (Integration)
 
 * [배너 광고 연동](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EB%B0%B0%EB%84%88-%EA%B4%91%EA%B3%A0-%EC%97%B0%EB%8F%99)
-* [전면 광고 연동 (이미지 & 비디오)](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EC%A0%84%EB%A9%B4-%EA%B4%91%EA%B3%A0-%EC%97%B0%EB%8F%99)
+* [전면 광고 연동](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EC%A0%84%EB%A9%B4-%EA%B4%91%EA%B3%A0-%EC%97%B0%EB%8F%99)
 * [네이티브 광고 연동 (이미지 & 비디오)](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EB%84%A4%EC%9D%B4%ED%8B%B0%EB%B8%8C-%EA%B4%91%EA%B3%A0-%EC%97%B0%EB%8F%99)
 * [Pre-Roll 광고 연동 (비디오)](https://github.com/gomfactory/AdPie-Android-SDK/wiki/Pre-Roll-%EA%B4%91%EA%B3%A0-%EC%97%B0%EB%8F%99-(%EB%B9%84%EB%94%94%EC%98%A4))
 * [다이얼로그 광고 연동 (V1 : 배너형)](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EB%8B%A4%EC%9D%B4%EC%96%BC%EB%A1%9C%EA%B7%B8-%EA%B4%91%EA%B3%A0-(V1)-%EC%97%B0%EB%8F%99)
