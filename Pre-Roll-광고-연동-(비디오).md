@@ -78,23 +78,23 @@
     });
 ```
 
-## 광고 리스너 사용 (비디오)
-* 비디오 광고의 경우 비디오 플레이에 대한 이벤트를 받을 수 있다.
+## 동영상 광고 재생 리스너 사용
+* 동영상 광고 재생에 대한 이벤트를 받을 수 있다.
 ```java
     prerollVideoAd.setVideoAdPlaybackListener(new VideoAdPlaybackListener() {
 
         @Override
         public void onVideoAdStarted() {
-
+            // 동영상 광고 시작 알림
         }
 
         @Override
         public void onVideoFinished(FinishState finishState) {
 
             switch (finishState) {
-                case ERROR: // 비디오 광고 오류
-                case SKIPPED: // 비디오 광고 건너뜀
-                case COMPLETED: // 비디오 광고 시청완료
+                case ERROR: // 동영상 광고 오류
+                case SKIPPED: // 동영상 광고 건너뜀
+                case COMPLETED: // 동영상 광고 시청완료
                     playCustomVideo();
                     break;
             }
