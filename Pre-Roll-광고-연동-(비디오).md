@@ -81,39 +81,23 @@
 ## 광고 리스너 사용 (비디오)
 * 비디오 광고의 경우 비디오 플레이에 대한 이벤트를 받을 수 있다.
 ```java
-    interstitialAd.setVideoAdPlaybackListener(new VideoAdPlaybackListener() {
+    prerollVideoAd.setVideoAdPlaybackListener(new VideoAdPlaybackListener() {
+
         @Override
         public void onVideoAdStarted() {
-            // 비디오 광고 시작 이벤트 알림
+
         }
 
         @Override
-        public void onVideoAdPaused() {
-            // 비디오 광고 일시중지 이벤트 알림
-        }
+        public void onVideoFinished(FinishState finishState) {
 
-        @Override
-        public void onVideoAdStopped() {
-            // 비디오 광고 중지 이벤트 알림
-            playCustomVideo();
-        }
-
-        @Override
-        public void onVideoAdSkipped() {
-            // 비디오 광고 건너뜀 이벤트 알림
-            playCustomVideo();
-        }
-
-        @Override
-        public void onVideoAdError() {
-            // 비디오 광고 오류 이벤트 알림
-            playCustomVideo();
-        }
-
-        @Override
-        public void onVideoAdCompleted() {
-            // 비디오 광고 완료 이벤트 알림
-            playCustomVideo();
+            switch (finishState) {
+                case ERROR: // 비디오 광고 오류
+                case SKIPPED: // 비디오 광고 건너뜀
+                case COMPLETED: // 비디오 광고 시청완료
+                    playCustomVideo();
+                    break;
+            }
         }
     });
 ```
