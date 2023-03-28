@@ -14,14 +14,14 @@
 * 4) Network Type은 **SDK**를 선택하고 Custom Network 이름을 입력한다.
 * 5) Android / Fire OS Adapter Class Name에 `com.applovin.mediation.adapters.AdPieMediationAdapter` 와 같이 패키지명을 포함하여 클래스명을 입력한다.
 
-![Custom Network1]()
+![Custom Network1](https://github.com/gomfactory/AdPie-Android-SDK/wiki/image/android_sdk_applovin_customevent1.png)
 
 * 6) 저장 (Save)를 클릭한다.
 
 * 7) [MAX > Mediation > Manage > Ad Units](https://dash.applovin.com/o/mediation/ad_units/) 에서 AdPie를 추가할 Ad Unit을 선택한다.
 * 8) **App ID (optional)** 에 AdPie에서 발급받은 `Media ID` 를 **Placement ID** 에 `Slot ID`를 입력한다.
 
-![Custom Network2]()
+![Custom Network2](https://github.com/gomfactory/AdPie-Android-SDK/wiki/image/android_sdk_applovin_customevent2.png)
 
 * 9) 저장 (Save)를 클릭한다.
 
