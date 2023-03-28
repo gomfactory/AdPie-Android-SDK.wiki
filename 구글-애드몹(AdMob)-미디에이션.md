@@ -20,7 +20,7 @@
 * 7) **계속**을 클릭한다.
 * 8) 각 광고 단위의 **클래스 이름(필수)** 및 **매개변수(선택사항)** 를 입력한다.
 
-> Class Name 정보에는 `com.google.ads.mediation.adpie.AdPieMediationAdapter` 를 입력한다.
+> Class Name 정보에는 패키지명을 포함하여 `com.google.ads.mediation.adpie.AdPieMediationAdapter` 와 같이 클래스 명을 입력한다.
 
 > Parameter(선택사항) 정보에는 AdPie에서 발급받은 **Media ID**와 **Slot ID**를 `{"app_id":"Insert_Media_ID", "slot_id":"Insert_Slot_ID"}` 형식으로 입력한다. 
 
