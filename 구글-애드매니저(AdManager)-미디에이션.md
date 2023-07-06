@@ -19,6 +19,7 @@
       (4) 이름에 'AdPie'로 입력한다.
       (5) 광고 네트워크에서 'MoPub'을 선택하고 미디에이션을 활성화한다.
       (6) 저장을 누른다.
+![Custom Event](https://github.com/gomfactory/AdPie-Android-SDK/wiki/image/android_sdk_admanager_customevent.png)
 * 3) 수익 그룹이 등록되어 있지 않으면 아래와 같이 등록한다.
 *     (1) 게재 > 수익 그룹을 클릭한다.
       (2) 새 수익 그룹을 클릭한다.
@@ -43,4 +44,4 @@
 
 > Parameter(선택사항) 정보에는 AdPie에서 발급받은 **Media ID**와 **Slot ID**를 `{"app_id":"Insert_Media_ID", "slot_id":"Insert_Slot_ID"}` 형식으로 입력한다. 
 
-![Custom Event]()
+![Custom Event](https://github.com/gomfactory/AdPie-Android-SDK/wiki/image/android_sdk_admanager_customevent2.png)
