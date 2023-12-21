@@ -14,10 +14,6 @@
 * [다이얼로그 광고 연동 (V2 : 네이티브형) # 추천](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EB%8B%A4%EC%9D%B4%EC%96%BC%EB%A1%9C%EA%B7%B8-%EA%B4%91%EA%B3%A0-(V2)-%EC%97%B0%EB%8F%99)
 * [리워드 비디오 광고 연동](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EB%A6%AC%EC%9B%8C%EB%93%9C-%EB%B9%84%EB%94%94%EC%98%A4-%EA%B4%91%EA%B3%A0-%EC%97%B0%EB%8F%99)
 
-### 하이브리드 앱 (Hybrid App)
-
-* [하이브리드 앱](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C-%EC%95%B1)
-
 ### 미디에이션 (Mediation)
 
 * [구글 애드몹 (Google AdMob)](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EA%B5%AC%EA%B8%80-%EC%95%A0%EB%93%9C%EB%AA%B9(AdMob)-%EB%AF%B8%EB%94%94%EC%97%90%EC%9D%B4%EC%85%98)
